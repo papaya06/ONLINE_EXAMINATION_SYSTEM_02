@@ -75,5 +75,5 @@ oes/
 
 - **Backend**: Python, Flask, Flask-SQLAlchemy
 - **Database**: SQLite (zero-config; swap for PostgreSQL/MySQL for production)
-- **Frontend**: Vanilla HTML/CSS/JS (no frameworks needed)
+- **Frontend**: HTML/CSS/JS
 - **Security**: SHA-256 password hashing, session-based auth, device fingerprinting
